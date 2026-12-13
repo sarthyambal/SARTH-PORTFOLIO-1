@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1c232b" stroke-width="1"/>
+    </pattern>
+    <clipPath id="portrait"><rect x="845" y="105" width="275" height="420" rx="137"/></clipPath>
+    <linearGradient id="glow" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#00d9ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#030405" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#030405"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity=".55"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <path d="M70 92h50M70 92v50M1130 538h-50m50 0v-50" fill="none" stroke="#00d9ff" stroke-width="2"/>
+  <image href="/sarth.jpg" x="845" y="105" width="275" height="420" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+  <rect x="845" y="105" width="275" height="420" rx="137" fill="none" stroke="#00d9ff" stroke-width="2"/>
+  <text x="90" y="155" fill="#00d9ff" font-family="monospace" font-size="18" letter-spacing="4">DEVELOPER PORTFOLIO / 2026</text>
+  <text x="85" y="325" fill="#e9eff0" font-family="Inter,Arial,sans-serif" font-size="92" font-weight="700" letter-spacing="-5">SARTH YAMBAL</text>
+  <text x="92" y="390" fill="#9ba3af" font-family="monospace" font-size="20" letter-spacing="2">FULL STACK DEVELOPER · DATA ENTHUSIAST</text>
+  <path d="M92 448h280" stroke="#00d9ff" stroke-width="3"/>
+  <text x="92" y="500" fill="#9ba3af" font-family="monospace" font-size="16">BUILD / LEARN / REPEAT</text>
+  <text x="1035" y="500" fill="#00d9ff" font-family="monospace" font-size="18">SY.01</text>
+</svg>
